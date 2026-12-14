@@ -1,0 +1,363 @@
++fJWuNIQw6Sw1Mn4CbuJYFizk7PTVAMOxL0Pw2JJjvRv59xZAilkpWEMaoUZ6SuIujZ5Skc9ClffOCUSYhJ2Gh771dDhaiQEFxLk+cs8ows6jGpG6sh2dOHi0ScHl/s+LOe41Os2YknTsaVLmKDu1U98EIbDKKDelu3FGPzZYgPCLLt0SjEfMzjoqOutb58RWFv3Xcsu7nBx8MCm4yR1YisJuoYe+t9xr0hrU38VidgMA4NR8kuWu77wBDUtSx3iSrf2zkWkJzKRfGS3qEi5UZ3TsRBq93c47yGr5zRKE52NolQt0sJsJINQK3O1EOBGgSNEB1E0zkMn+UShgiJFrgA10cVHGcJOYAQedyolCPEJ7umfH/UzfDNznkdJ4r0k0zBgaCNt8Vu8hcT+4rtg7KyfxxkTxK7pc03e+N+u582E1JOGSK77tRqHVOMaq+0kJATd9vKO+b7ixX3kBRZrCfMO7OD3/x89LCZd3uUvOAu2GK62WeKdbAkhZNu5r25JJ2k5a2NPiYCA/QtYzSwMFLgtG4/bjPUago92hyJNmUkPXQgrPygFhAl5ovAgWdGtWCyzqShQvfgRkvozG14r6yplyfYfqzR9IXV20aECfywsIs0p+QeU1AXYJLt7X6IVwM3i0cenec5VE1qJ6zzVHYxANoJ0s4CWfpfDsoFpEB39FFPbGHJVVJeM19by9xVcVo+DIcEEM1p2sRZFwEJIH3f+d/3CV6Os5gAl5Wplnur/lOPgxZ/6AfExWpt90zooIpOjwxApuNYg5UwmZhXV9E0OhdtcgcFoiy2Z2fZnx5LpnCsQKyCwWqotDKsjvVIGlWYpdXRV9GFYT6ntRf82aFOzsI2g9kPxXKe/yd+yHKcSnUUS9YkLkUQjuWCP9XFh6wz2ryK54ne/EHVDeEFsG0sx22kBSaExFkNzWLMYp6Aa8vce+zGDG6jA0AQFcYGSXEtzBekfRk0nVRvnzya6SjFiz2XaD/QYBzUjnc2OEURpP/Lc7WaXsLIwKPjQKNh3H+9KMvNzw3BYtpTJ2tuW1rlImgAfFC4vRv/0/Kr/Rh28K8bblZeynHC7S1JJG8kSV51e7xtl+T2/8AdXSDbTyKZsywDOCfs6XnQhmg+lEvzUgZxKNwIBzlocuq6CozK9dGdtn3iH97b+Sy+KhUM2APWOl+PHQtIr0RjPAMKa75dF9ZhTcb1x0+4FEPHA4TEgNgPjypTL39hS03TnMBRGIdN0DjK16u0GPmSR57wmpIdG9LH2Rygtmy2LO5nsZnzC8d0M5kU8eODwh23sZulCciCqSHEEER0nCKgmIP7OPXbmlWUDo3QY6udmHKE25NRomzClyaPb7hYYTeSMq7z1upqhiRnD66SOy6eQF4EuF+ubQR/SLJRJVabx93sYwh1NSK2yxNEUF0T14d0/5jjuDsOoZibQ3AtORq4rSKIVkEk46Sp3k6Vw6mQ6us5ZpXHQT+LZJ9+NaHlWp63oofkIwJxcRIj44r3RqidbNLHfnxCjwP3OLZujwNR5sxIZsNwpcn5txhK1RUhditEb+LAEo8mvK1FATiozRqVJA+7/zv+4S06yYksrFNHRUmUbgxdQR9KrlaIHk+H/hYFwI+vEI68jXwoVP7C/1aL5nOgGuLmkxWxN+P/KyQIyFjlaarf4PvIk7mNS5NAizii+Gax1v/zjuAYKqD663BvzrI23+kE99IyfKisTTS9HtYIVL3KhZk92LEzZ1b80RKZ/OFAjtPrWi5WHAOYIRk95yglVX2cgZiwZ+nPIO2T1AjN7XalT1UasYYh6pK1syVBrgCNPtiU9gjLP+UbVeuL2GfQLCipxUkFjh0+iHpJiIyrsuQssDuGvX5Y9XE4pcD+PG8Yhk7291uGtGUkaWLLnlB2yUtSAB2kmUF5uhujHx5w/1rf09ONtxyICIx6erC02LIbmV3RUCcNjx27i7fCmyJkvhRmQL7cz9aWwVBny0xKfRx7ShcPOXhXDb09SoPvfu+v1V2cPmLAWm7vJ75nxEiBrbVuzoT/jFyNPymKQZhXn4jpQh5HzxnOQI8m/X+kPzdkuVBrtM7gcGL+ee98AV4mMCVQIEI+3YHUFt54u5TI7cz09g21luuCASwUC7lGTKqKobY0WlMumF4CFCNwo3an/cibFn2XVL4lx8xbMd4dFaK9shLFdhEKeSK9UjtHxKVk9rz3irMU8t5z80Wy4YT7cn6mRMetqo9htT+ULkA3Sy7JSrupXjiYmXUAaqhIhcycN1/etnOcQXKYu+L+UnAw0EzzjQUSP68vNuTCCxr+IK3Vtbpahju0f61/Q5WjSR6qMCvIOCqO4cgNhovK6gPCjxddQ89s43lPopWD29lnz0H/rdDLh8WOjSt+Ni49NWtFNfSoIErA03B42K9GBQIPaJTPhJHJZnyXtHliXfWiZ4lb0fG7OpZszVEwJdB4sHPJWLYuKfKPUa7dmpXizuJGVfnBhRo26v3trnwG+RAPPZLe6dS+NCJw29Nw+xLO3NVjrQtxFZAgvvdxGBVZtBTRgsMlGFIywRHNI3eh9PB/rrqZIBbbWuFzfP+/YT2xvFIu0RL6GwPAtVigIpZgK3qRY/lJPYDv8OvzErpTvGBLZZegNTackn1/YagjlpAJcBcTErv4xlS6IREf/krd4YG9h4MtxmchfpOmcyLsBO+vAXbLx8vJSWk2PhLUV4IHqoVpfovGgLWxLW8g2DwM5F8gqcBoO3dVB+wP0mw9vsHK8/qgT9JSJoBB8z1ig/FLp7UO64wfz9T+0cjxitfnCFdIzfUky/zBojwfdxqDNqm/ZtAIH/THlvT+wkW8kL9W5lwKTkM9QAc2lcoLquqqPQhCMpgANX7NBghTzbFZuIeMGlYgWzBr7DeJPTUTws5CkA+Y4i5rgn6z+1QB8Tfs60s0MOZw0iknW4I18X5pZfEjLAn+1lUkUPfPTjwfcmg76FwqgnZFMSNOsAUpyKtM4TPNemaA/+rKhWnTCJda8/MMDAbjtUzy/H88LvK5rZ//6vHZhFvxXLRJG/0o4x32+wcr/+RGtPk2YLE3CKe/iF39gFqSuaan2sJXtNFaK/KHgIT/OM9Om/EH5MJaCnoqAIVxmg5azKodSEyDAgbyj5yfFfJ8mYJlHVKab7w3sZPy3jhFIthsOKLOZfz2I0i7jdCv/INWn9zwD+EfAuPW63HP0dIVHTNinRl38x7qwoOHhR4tyGp+HATjo2U/nkk+ckvvVFPpXOqYVUJ8Jlr42g4oXvhuCb1LUrtGDqDIxObc/+JWIGXXO7fmmfBO+LxEtgoCj10Z2iW0B4IxCVgoSPoCiv4euDoogTSzy5F3GoSGlJCPVgCMGmNaqWeny0zjyBW/uotyjWMxUNNVHfL6FCTZ0fQqOut/6qo64xr4qhvCN+0osQ5aHyAJAOE/QDxqDh9fE6Is2kYWRetYV6pyENWqlERsHEutqbe7HLN393jnuKbL+0O3DSg4g9ReDJ/LxcOgV7p6pfiSWgZ1q317BH+U1/Y7OrmNva3uOitjyy3r2oB+LzC9Ytd7mxNp7v1B88f09BW9+RUrx1FYsKteKkGPvB5hlLdkI9xTxT+8RZptem3jkXXpCQGoY84UlWe0tUSAE+DlD37E56GiqKv11LOhSpG8Zy14mLAsigOKrx1yrI4Gtktix6pBaR6rIG+h+QWS+Aj0MX1hZ1t9MUeUTzKxAVespd1277tr5yBtevAJhPAxQBxpQqBvyKcb3QefP2Gnn+jnKP6LQm2X+CXlVDtSYWcpofD1+D/HUZ3sd0V6dbvk1R6enG/LJoB6AilA0/FtYbi9tWpT3DlyVwYESsqQgyVjHb1sbHCqty0EfvSDRowmqQEZFMxMJ/tZVIB5aDBmJtoBfiLn3mQ8eRJrLdF6D3ycwjW8I5iun/F1eGdggF5zEN94C0angMQZis7vjGXsf/+rx2YQlhRiOAqbVNaeQJIyAh2pUfbsNS9WuGvdV0A5t4OHss0YWCEJ0anD2Q2FLKqKbgQXWzkpSBVHiYCY2ObZNQmEwCRI1dnQvhHFZip/U8LTLCqjGYsf69QY2Ph3nTiT2vG25TRM2Gw4os5lvALUjMkvTNxssaNK/4H7stUao0Au/3Lc400Vh+iJmACmMgGuDVd6QSRNSSfNC/ReheE+0MPlQnb8/JdYhYwoX0eQ4UC4MOClOe38r7tc19uYXj9pzgYEDWh4ftCTlqSArUqm/tjZD27p4iLTlGzt3bhExlzRHuMp3tbI4BPpFA4nNz5R2Cg5NmpIKPXQo9MX+WtoetTl99sRyUDK59Qyqj4a5AHyEEFKWVsTzIQiIUWJ+sHQ5tkF9obh+FKuGtaTJQAvOEUkpzmZarG+eT+wa05U4h+D/XY9KkGoN2qI6zejyvIOzmWoiAiaRPbiige5stfOYAOl0hsoD67Exrux7bjYevHsWRgEVJysJ+HxetIi3+bMm/4F6/38Stu7FEFxEcjqOhHNvCrIolrHH81E+MkyzWP5e5c5AgtK4DsFtrPGbFPBw1N5NxFsNhqSmQjeuSQVoueA7vx2jkloMAljHYRYZlgHKXY5y6BAIqTgHs2krfD6EYkx13SXSC1safpHJtoWATUjM4WzGVsEcQX8twqa5/ELdgwWAVPWedTUVqy3kYTvMgddk9XNUx2F8nwyE5G7Doaqw4ywcG3f8fHsNbTbORI8QBeAeNwJkqtCBQot5AzTUCdh1cuD1GfE0Hsc2lcoLquqqPQhCMpgANX7NBghTzbFZuIeMGlYgWzBr7DeJPTUTws5CkA+Y4i5rgn6z+1QB8Tfs60s0MOZw0iknW4I18X5pZfEjLAn+1lUkUPfPTjwfcmg76FwqgnZFMSNOsAUpyKtM4TPNemeddWWnKwtXnBZxhX9NjC4icwRLSAEi2BJPDLHB5r91fQdEiNd4Gqcq4oi8A3iGhyv/5EqM+Coe+FQvS5xC71fik9XnmztfId8j+p4Wrd47ALsQpmexhnIIHko3OLqCnOVK5jRpX8AwxkWTXSYKkRGz5C3AAB6i4nesA6/6AbEaGiF9v4enX4YjM34oihJm8ICrXHEwdgUDEvdrtJnp1oZOTdaFEyopu54ETbVIuIQ0ZynGP3DspH7uiQOnWbck6O2ojwsPHP4cbgzBgrHHrxh/DxTWul3Cau2wFNwQ2GQYp1iCj10RLdlgvKj7O2Px/OBd+8OBEfzB69IHj7kPJSzIh1MMyv4evcX2lOCsuUDqqwPeQF67P2nsj3ufFd+Mz76Mh19xIEBpAzGURyqP9vJbFpKVJWt7a4V9/gUeaDtOfG15Gn37IocdOS6dQXth4FasFGtKM5rdjDso08mL2b5oSxkKUpoWPQ6PSmd/iZOhoxU5dOOt0BY2OPeBZsrV1DxfZyTDzJUwVeULGjJe1kpVEQcCdI0bkqMUfhqomdY6oIlM5kb2tOXkQvvP45nO6VXvdV4woqiGjVP+XXkU2vFSDH3g8wyluyanXQgdXRrSYvVm1EXs47AvqMvaJVaBJOpJRiBIzl86DkeY+WIwol6rYCN9J5BMNWzh0v0214tQu/2owxeYHGnx2IgllGzkoS6tPnEnvYhOCoJVNAWc1cilKrez00kIZLl5TK8eqqn2KmJyBc8TWW9RuqgCEUkVHRxrTVY34KbjdXMBq9NsqE0Ph6Ayyzj/FRtWtoPy4NyHeN6ZiuIr9hUPuDva28MXaq4fWwu0N2yjvT6rTf5MfciKDVv1Kl9l5qu8nnO2PwPz9gA4WxYzDQmxkfa6kPLVfqa4YnDZBW2wVlGrwm/KwZDmlaEvTgVCuueALijlgewWCyyKmdNBGQlLIcdRl8THcjt0qYNhf4akc2ORVl3/6J2enzMNcnlqMLLSY1cfZQQMsdCn4Qbhe3prTgxJusxRowECLfatcgdeW5XACmVnfOUTSm/rouml/UjebJxtB5RZKbPk1Is8pnYXhrdoyKYVWsBhcGGN7Q7zwry+p1vImUS5g+YZyv0j1m1mWptaK2qTDsxH6+eH3T6+06BtZ2oqVi1xtpXMynbY0lF8v3mMZqAZN9TGbCkiI1v0O0OXpFKb3QNTExfRKAlL3QQ7WNN79gXfFsRqBDyQwPA4x6mWW87Prms2/voUPbfeaVF2K9epIcaj1L7ti8GC/8JeTzJVjR47KUWl/IruHdiOUu+lVtHnf/O0j0+KW9b+rmcZl7cBYo3HncOEbqGjYjff1mSq0J6t/u78W8BBqIzDFl+QkGZQM2Wb+RA5g7F+yuWKG32vyurw743ZHp5APQUw9eb9ggfNPZBCCzvEQrvlBZh3BjD59JcznCQcB8K2pemy+o6ELWBDvXmcM5VaveV8tCn2tiGyRxbJSsj9Fl7YvGFEbBm0kuGX/Twx8JIeJIVnsKOeB9iKY1+Vs/kj1gewxfSaNUfET8apWYexWUKyV+coJRbLrwJBpWbFCGN1ZOjnJkNK6QKhmqa5bM6tOj19mND3awA+a6yhBhDFJXvl2C4bxCiEtQyYlmCH/WH58ebk4/sIjzu63Hfn2+Bs+PGyJRxRPkJmAzBbao86v8Z2Hu7kHcpYI0Elc33J9vJhyia/UEbd2UwPcAxQ8YnpYd1fNoDT5KJa7KpGp0zfbVTMp8q/ZBrXdUl0qY8GMd0bh0udpBSbgU6ILGnkcqRUml0QI4I71Nt5236tSuSXifxq5Ma3zuuHxIGu3otOHDN/sBqCBqoGQZ5oHnnfTKf1Kp1TFJKaGRNueTmvs0JviFtuqFKhUfYK546gussmKS2wLEyfK9Jr8sWNEAtcEHVmnaf+RQQB9S34NH8HmuFp+TGLO3VO4oKhH4uClSJOLnN0muKvBRazBL8Vgvx+apHx0JXqiaq0cO2ESvYuGk8QHBJkfXUEroB0XvOGRgny6kkCSPTlZu463qQt6mdQ+gtzKzLr16/GXG99VZjySXU3Ix7/Ij2ry0Qy/3kDQwyVTsB23/aqBaosFaHgBcdyPIxD3BWQ27y2io56ijVArqxX8l6U6X+jvys91A0vgok/2fQPCSVlE0lml7cBgZ4rgYuHg7uReVHKQIlEAjb3YJuiVH99d295irVq9OJ4qrn3QzeLcxiXa1sxHLtKm//36UKJB8tGd+fSAWOLlCDzEFKRN5jZUU1y8EB/9/5lucSqJh0et2dkHmJbWf6d9KRIagzTm6eVhCsfZfGmAyE4f+pumWUYRoSdGkjpdpJm8E6acefC8bKiyNTtPst4Z+m7xMa37xQM8IXCPK8M1gXDcitXY8u2Om9A0e0cp04qY9h12T4rrQCs5uWbOysaVNfRExqJ8J5r/K/TnxtIXKGobphlGCWfAcME+TxwraurxBCcgNVYes2IfNibaV3VxHnxhtTA9nppBAmPsHCD48DrPHc6eVnVpY06qlfaYQ/tb3vsA+GYVPrkppTVaPOSmSsjlsQYhMof2g0OsoD0Tninr1DSLhoL9w/Dy3Bdgu5Zb5Omy/CP4l73JwrdzCpDFMiwM1zIrzEvvU2E4Adp6TzT6VbuXvIgZX8c/yM+CYu5qoxV58sA2vn0Aiuz7I5wQexYvSgTceANd+4CZ9gXbODrxrcZtzdX/H1aKIBvXjAXDLOP8c9q1tB+WwBWovKfvNmsDKJP7M9cL7+HJbubRWjDpccbv9tBVwi29w3oH9JL9k24DvJoEwi/kcc2tC5TQPC752bZhWeYCo1wRgCY8EzxaB/rLxfo+p54YI85Fq+VlvNQkB+xiOh0a4vLpJmNruuh7RSv7o3xdZZMUtIdzpVyLh1SctzYSHhOyA1wACJ1s+VJGTfQzu5j1ldxTH/o6mGkbl/OJXM/z5fUTIz2k6itpR5IELkzBCo4ST3xjqOieentTJVeMYAUn/2Q+2cMjAEtBVKdXHhYGodtLXyr+eqsTppayFzjC3/3DKAQujAaKa7GYAEPK+2bMyZ3vG796+06BgcdxsnWZW8hw4JaWoOxf/nCwuxDhPUvUVgZUSZW41JU3d8LtstAUY4OkCTSqOv/9+lCMQaZP6FfbfoJJnXjoAolCN0gTg4oq8RJLdQcSsECgv1JDjUepfdsXpEd+0SJiclOmSfu3yG8sqGHQy/l8M/Ne1PF7Ow1uq1gew2Ms4Vwpn2Qdt+tMv8fUt6XRiJI3jCd+Yy3OoFCIgTMFlzP2VoG7WU4w7xdeBP0NGsdqJ3WiKYIi62Jw5XmtccFjzmAfLSrYmd5VuNChDDk30ksfrK184w4iAaOuH15DtyUFliaseIrfCGawCs3068WGAu0h2Ep//TFrWvZG03cmPnv95a7f07viMXuHMwyknna1fgj+gDBQDlKbtiGLswv8gTvjVHak0XyNG0CYsG3VuYQ5ulm7U+hCMrXi6h8T/F5uKoK+juA9zOp7n6m5gz7BhqVy95MPEdFw+JiBj5z9nYFi76LhJVdXlnSi/Zb65Sx12WleIltr/xMKUzcjAMJAkpN4Lhfywavyjn+dK8d3875BXcmS1X+eIUXOBhZGXXsszuBIpjOljKFRKKgdP90zVNrFjBM6tMKvWf1Ai26kkSIqcbBgOkOsGFJuBTogsaeRypFSaXRAjgjvU23nbfq1K5JeJ/GrkxrfO64fEga7ei04cM3+wGoIGqgZBnmgeed9Mp/UqnVMUkpoZE255Oa+zQm+IW26oUqFR9grnjqC6yyYpLbAsTJ8r0mvyxY0QC1wQdWadp/5FBAH1Lfg0fwea4Wn5MYs7dU6O5kG9jipoR306sPsAPBQHVJy3NhFjS8QDf9jREGCBPpyregj8CjOFKYfwwDq1Liw3VX40KS7taWjDltkO46R/uD/Mzl6m0cEBaeEcHS4i/azDxWvW95gslzdNKhbD56SyEDTW09gXbwUMartS6WqgELnftbpCUo7u2WjSQAWNrSHq4Z9D3+9eo3zxT/rrOA/+FHPbRFpuOUfWHBageJDJDyqf9nn6KxfQJC7Dsz6Vd87m+e2iKRX75KNAS14jyqIlUkT2qeGrycTfXyRWJMytKz8Njhm52VNRx1ugv5hZUeIivxpJLQooyaYyf+R4UoPFUsZcC8tG+eJQzN+kKYgxHPMIz/2tY3nLM28dn31tWLHNQ9IqsNJNIqKjjNERfV1Tt89lS0lrUjYLNmM3oWNh7CyuBOo8DFPUyvm4/AE9poEISECfLAaF47Z30YIF6BendBN42QXf8qT70CtYto+/Xy12/rrGJfC/+IZK6JltR3exd3UC0LVuCLMj0bG5/Jy3n2+af0mI+wdu5v5g8g6+wv4BUfXsKmeAqzilvsGGpXL3j0nW0ne4iT0Jk7DzGOcBq1p+co4SVXVfU8MOUDYvVre7bGt2DmUbzn+U5omfVCAfNWJiBA2YTMZc0nrnaWcWD9pfk4CJzJqk9PCUiSE0o9CEV6YB1Sr4Lrq4K44eJ4ua6WMWBxy8/+LQwudIEkqnO2SkjxvgvUSi7KQO5P5epCPvVRRHfd7O5SZxk80yOjcfFwx73mhTCzSusdDkea2wFoyKGqAAO46uqRwAWiZJ4GCAHb+KYdVTwb8nNephyzeTFkla8M2rRlOMppPzl4OgqiYhwFi/6zDWoAEsjj9jzGCcGJYMDBOkETTCo5xGmkdXPNC0FmlTHB5rMLAs30mCSBaG3Cys8/UiQ8Oyr4Me/wKnJS4dI5Z8EaeKJnzRJK1BAvck+P+OMMxjounwVx1kDK96Hmu+10uoX7MQxCeaS0sNqw+isMB0lEwQP7Ne1VAcnMTtKKzOiTSWIKbakqy/5CfvYVIDKhkuNnLJ1UkoD1AA3/1j5rQ2Tes7IoSeC3OxI+ECbsoSU9UeOUVv2wBSLldvwx8cZ7CWLy7nW4HNUeaG8G27jxbPWWBnWWTNvXbwv54NXorFuhYNoRNelT+zZR3XL3ciRJxJmhw4M2Kn6IwwP0VhEJEpapgc+8lG83974IP1biiCOmfwef5jvVMDEF6Y6KHbVJnILten64KgsRP4WG4YwTpLroIqFPx1YQqfuqSc0Fb+0P4MdRDE+jkOo/viLashl9IlSTKKhpN0gIsQDuua1jklRUbOXbGkr/+Kj+aaXw+dJjwOV+4hsyCxVD0pJ47InJKEWoyFsDObEophGfZ1pOkdYdhGEe9BLNMDb6xWwAq0F4MlsUiiep4A6gdWtLO+3YAK2Dh09Nno6PQCB5IPpcXkAOKLY3+xYLglBC3jXG1dGMnjTD6J6p3tcXZnmH7kqCg4DUUkDxzcK6AMzWlEqzZhnSiNNfph9gx6fR1HXsObpZXht/R5886fYzcsSlWH8Enk7mqnYThottcDMYFjkwpbstBIYo7+Z0a2i8k6DdiCA1SEN4PiXI7IzGbROvvj+sDa5Sb3RnuLOiEAMQLHqmd3r5q8EhjeAzS6JVLtiyhYSlW8H45JMatLvyAthog6sNbmhmiDAHVY0RuYUphtu3rTv54X1giS76PPUqv4JMk6QYTJfP8O48ZuPaUCRUcIUc/VjdX6HAtttJ3hXZiNmRV6tEnwqFmCpZfctCfcVs3FOu6AQdAhWuGhIalYAsYm3uoHB40mLdgUU8yEhod0WFzO/xFF/VHed0oY6Aj2rvhgqHYJl2oVgZaKPUXzH6EZA3l6Z7bo6ounMvQW0KXxDtkgeITfOcTEL/jBM+5XU2edM+nku6pq6x+mrP06l0v5qqg49DLzk+VOwRM6a8TRPCrUxTD6jO88gBqv0Huo0wkTc0K1FoO4BQYfwFmO1v4TUh//yxDceL7xXRuV1age6mEQqak1n3tpbgJ/Qxc6XjXOokO9sM50gvWkNbhvtgZjyvj9eO9L2uAxqgGEca456Uaq7sLT69sqIgyNetLLjq/pF6FPurvGiXQcpDZMGom9oO91uPy4m10P82Hzpi31q4a4AbPQ8mEGTMJqDobENGnim5y2EYWcaczTtsY905r/rDR7Lwbadmrcep4LRO+6XSxv1pOBtoG8T/BmvDVki67I0iuAkpYna4FK9Cmew225ug+VhhV8CpIJ7OR9mNiBQ8Si3uU0MGZny9dmoI4BgREuFaTwIQEgXUO7U4ZTcUZaCwPscxRWWgn3TgsZcGIK/wKESZxO2KqthBrHLQ/5Ro6Zw9YuDDEnPQhzT1x4DSVjCGg6oYVuZ9+lK0WDu5SoDQ5wW6CYCT7PXwxbCAvQXXVkJf7EIhHyFWrjhMHCKhscbxQOw65pXf+CJfxur8mxJvBK3BBL8jEZQ7fC5MaxRnlpGH4deHNHkEGNxGMqd/MlF64IyMofJFbEL1YAC2brvSJgCsVkUutQGVSE7AV8a7JEA5Q6WZ67j/yfC+Z4bcUHkSVjwlYU6kHSWksz4Kt4FmSvVEaUNpkFG/XRoq5vfslBksKaH7yprXvXh3DiFVWejTrsehLXk8p3PMlEAZrCa7Dfm3Dr2CL1t0VbHC3CiSXRm6rg1JoKmhA3PDuifur9KkpEsFjlwRNtQTJ0/7nuJ6a8T9CeDjoFDIJUcPFUQ7AId4UCaAzmkTzNrH6f+jSUYqSqPjMYnbnd6aMv9rakWueF006HG22s9SbrsIG2h+n9KvX1/ruTsgWP2MkYKEX3QcpDZMGom9oO91uCrYAqhIMx+stxTlOIUvlHUxdbBlSbn396TablLxfkjVYS5hfNu6pLXZOX4/6yIrQGpdKxKxYy7Ij9XkgguiaY7hfvwCoJ8DJ4JbzrokJnAwkBQ1LEDS1QChVXzHF6LCcsmXqQ+ALOE3yQKofJrO3x9NmguGvJxKl8sxidgbnlPeAt2Sa89c92raxPEIixvVbnOoafFQt2xcLTBLKcqX5zwyzjKwgJhHnz0D6JZjq6RfJPJ3NVOwnDRba4GYwLHJhS3ZaCQxR38zo1tF5J0G7EEBqkIbwfEuR2RmM2idffH9YG1yk3ujPcWdEIAYgWPVM7vXzV4JDG8Bml0SqXbFlCwlKt4PxySY1aXfkBbDhhQkSdz4ZqUUcJlaJJN5VJDei6m6i1jfuC9T0QENL7EXn8FRq7+5vRlqsS+v1n9AunN1k+EIJFwpU/nwKplDiolPWIa9A/n66OBNFiXtKbalT0imHr1ru0mIc9Kjj0Rf4kby1/6D3bqsVyUo9/KNpAN25W4gLDRTdHDvIw99c7L/BAYz/8Fitt31YeMJU1JAKwSgh1H2buTGUaepOt+zuKX5tBoNEg4ch8F/xgt2XoavZIKe2uruUOOR7F/rCs4ht1/F2/CDljcdfCzh4/dvmadnc0nicoU/p/+Vh5Kr8HfuNKeCJx7NZOqacmkjbQp1jRdp8NUEQqjj2ckASlF4gwwgfwfI7Ey2RZaeaxC4vGJWhkTB3thnOkF60hrcN9sDMeV8dCYSBdV2F5ZYYaHHKx6FgIBEjOtFs9Pua2a3hprHZ6YHl3dryuwo3nAPp1wyFOsnI8a8fYLkUCiCPpq5cnBCVFbEMI7L4fOiLSVv9wGMqbspPdZwyNDtIYSm8R/8GAFXMePXouyjC13xDyEzVEHilN7r7g3if4M14askXXZGkVwElLE7XAuHCwcsOuN/gPyFbm8gBxKBOuHPixJTye/FTYpUQWk94Cs5+08kADgIk+R/U6RHcdWKHQ1yDGE+If2Q5iistBPum1AcZ1dTUfEwFD8PNg35U8zMHsCL0S4E34KdbMDM7d/MeSzPM8aw1FSNzVFwxqv5pmylqSBu8Nb2TRYUvKpW1Rnj7+2jPXzjHzUA2wF6WOaOQaVMcKqfZHGHUhwvohHkL0i9VaNtD6PLgBEUdVKTc9/p6kG4zqCezBuTZwEA5JnlgZZY/w1NreIgRKm+YvHbap6UDwEqqLXZylBTecC08qXT5fIly4cE9+f9W/kGgMP+sFS3SjDINoH2TYtI59yDyemtWLzK4XUGtMj46clcYAHPRjcj0T285Go3f01dswMSHOmR6xSTzttLC6VOGyOieI6jcGTZO/7fQ2Na+6G2v2blgHYVE+lZA/NVN5185RShytLikudGms+Uqy6IlHQP/Ng372lnAstbRzVstG92aZS6q3DjgjG0DfObjbM43aNdkJa3itmwlBLYIADju3+J8c0RO69N+FyMvGZBTS53kLFIin6p6TJMALTTfAqwA04N/QkXA1S367mdi3uKarxhtNvJfGgAHK59VytZykOPP9FATFy/ok9Td1n9VR0BSaHA7cOkufNFSz4vHbap6UDwEqqLXZymb9QQH+MOVnloyH6UJutg6wVmFZjEdiW+nAw/87I+E/LRg4+zUWWWhEj3UP4+3ZRi4FtOaQ+cbd9HZ4dRLE98fW7/zdzwnwEXUw9ukAKohyYel8uIbCXc8M0hHroeyuMap/7G+S6W6WdLiWk+lcAC+KifcwBJMX04E1PzqS50aagAcPNrQ2xhXTl9GZ6HMt8NclFcvthUzdmGAc1Ec/gbYBvqFUQf81bh5pAG7JimxiJ4mCZb6GoxZWc7lqxYUTwONmQShhQGb6D9bw/gG8Pf8vcGM48PHEPzpGFA+uYdtEdTzNGNJdSxjTsy3w5OrFWRl4sbYYBhNgogbYBvqFUKiGGcAJuLbhhxZlKqUEO6cqIb/Z2FE8DjZgu/sBtf1nOHJBbh/AN7g/5e4BWJWViH50jAAZQUlYElirxe4M+BD2wpEAyG+6V4lhMM3ibWvLh6fqtZTivB+wuylWZYagVvEUMMCAn4MLzEZb0WNgz4EPbCkQE7jGsp26V4IDN4m1ry4en6rWU5Dg/YXZSrMsNQK3iKGGBAAPU6urZbUAzBzzpkTb+dXLkbton8H5gSIBWmghMT9Dl9KpwLRcWWzcVz2qFbWPGqZcGaWkpZSwx8RPU5sQsbton8H5gSIBWmghMT9Dl9KpwLRcWWzcVz2qFbWPAAAOk4FNUAApA+9rQAwTgU1QACkD72tAAaou4y4/0VNUBWC8jkH8iDTH+ipqgFoP5EABdCIBeQyaFIMQLuFwIKiGTQPuI6gQBGi7wP8KUAy1BYHCkzQWBADgnIUaAAAAAAAAAAnetIjqjMkcj+U7VfD5oOfJxzaLcRUG0BSAmoDgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+  ];
+
+  // src/App.tsx
+  var import_jsx_runtime = __toESM(require_jsx_runtime());
+  var icons = { home: "M3 11 12 4l9 7v9h-6v-6H9v6H3z", grid: "M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z", map: "M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15", chat: "M4 4h16v12H9l-5 4z M8 9h8 M8 12h5", arrow: "M20 12H4 M10 6l-6 6 6 6", external: "M7 17 18 6 M9 6h9v9", pin: "M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z M12 10h.01" };
+  function Icon({ kind }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", { className: "km-icon", width: "20", height: "20", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "1.7", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: icons[kind] }) });
+  }
+  var sections = [{ id: "km-home", label: "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629", icon: "home" }, { id: "km-services", label: "\u0627\u0644\u062E\u062F\u0645\u0627\u062A", icon: "grid" }, { id: "km-coverage", label: "\u0627\u0644\u0642\u0637\u0627\u0639\u0627\u062A", icon: "map" }, { id: "km-contact", label: "\u0627\u0644\u062A\u0648\u0627\u0635\u0644", icon: "chat" }];
+  var filters = [{ id: "all", label: "\u0627\u0644\u0643\u0644" }, { id: "build", label: "\u0627\u0644\u0645\u0642\u0627\u0648\u0644\u0627\u062A" }, { id: "supply", label: "\u0627\u0644\u062A\u0648\u0631\u064A\u062F\u0627\u062A" }, { id: "support", label: "\u062F\u0639\u0645 \u0627\u0644\u0623\u0639\u0645\u0627\u0644" }];
+  var services = [
+    { id: "build", group: "build", num: "01", title: "\u0627\u0644\u0645\u0642\u0627\u0648\u0644\u0627\u062A \u0627\u0644\u0639\u0627\u0645\u0629", desc: "\u062A\u0646\u0641\u064A\u0630 \u0623\u0639\u0645\u0627\u0644 \u0627\u0644\u0645\u0642\u0627\u0648\u0644\u0627\u062A \u0627\u0644\u0639\u0627\u0645\u0629 \u0648\u0641\u0642 \u0646\u0637\u0627\u0642 \u0648\u062C\u062F\u0648\u0644 \u0645\u062A\u0641\u0642 \u0639\u0644\u064A\u0647\u0645\u0627\u060C \u0645\u0639 \u0645\u062A\u0627\u0628\u0639\u0629 \u062D\u062A\u0649 \u0627\u0644\u062A\u0633\u0644\u064A\u0645.", path: "https://kemixgroup.com/contracting-makkah/" },
+    { id: "supply", group: "supply", num: "02", title: "\u0627\u0644\u062A\u062C\u0627\u0631\u0629 \u0648\u0627\u0644\u062A\u0648\u0631\u064A\u062F\u0627\u062A", desc: "\u062A\u0648\u0631\u064A\u062F \u0627\u0644\u0645\u0646\u062A\u062C\u0627\u062A \u0648\u0627\u0644\u0645\u0648\u0627\u062F \u0644\u0644\u0634\u0631\u0643\u0627\u062A \u0648\u0627\u0644\u0645\u0624\u0633\u0633\u0627\u062A \u0648\u0641\u0642 \u0627\u0644\u0643\u0645\u064A\u0627\u062A \u0648\u0627\u0644\u0645\u0648\u0627\u0639\u064A\u062F \u0627\u0644\u0645\u062A\u0641\u0642 \u0639\u0644\u064A\u0647\u0627.", path: "https://kemixgroup.com/supplies-makkah/" },
+    { id: "admin", group: "support", num: "03", title: "\u0627\u0644\u062E\u062F\u0645\u0627\u062A \u0627\u0644\u0625\u062F\u0627\u0631\u064A\u0629", desc: "\u062F\u0639\u0645 \u0625\u062F\u0627\u0631\u064A \u0648\u062A\u0646\u0638\u064A\u0645\u064A\u060C \u0648\u062A\u0646\u0633\u064A\u0642 \u0627\u0644\u0645\u0639\u0627\u0645\u0644\u0627\u062A\u060C \u0648\u0645\u062A\u0627\u0628\u0639\u0629 \u0633\u064A\u0631 \u0627\u0644\u0639\u0645\u0644." },
+    { id: "marketing", group: "support", num: "04", title: "\u0627\u0644\u062E\u062F\u0645\u0627\u062A \u0627\u0644\u062A\u0633\u0648\u064A\u0642\u064A\u0629", desc: "\u062E\u0637\u0637 \u062A\u0633\u0648\u064A\u0642\u064A\u0629 \u0644\u0644\u062A\u0639\u0631\u064A\u0641 \u0628\u0623\u0639\u0645\u0627\u0644\u0643 \u0648\u0627\u0644\u0648\u0635\u0648\u0644 \u0625\u0644\u0649 \u062C\u0645\u0647\u0648\u0631\u0643 \u0648\u0642\u064A\u0627\u0633 \u0627\u0644\u0646\u062A\u0627\u0626\u062C." }
+  ];
+  var sectors = [{ name: "\u0627\u0644\u062A\u062C\u0627\u0631\u064A", detail: "\u062A\u0648\u0631\u064A\u062F \u0648\u062A\u062C\u0627\u0631\u0629 \u0644\u0644\u0645\u0646\u0634\u0622\u062A \u0627\u0644\u062A\u062C\u0627\u0631\u064A\u0629." }, { name: "\u0627\u0644\u0635\u0646\u0627\u0639\u064A", detail: "\u0645\u0648\u0627\u062F \u0648\u062E\u062F\u0645\u0627\u062A \u0644\u0644\u0623\u0639\u0645\u0627\u0644 \u0627\u0644\u0635\u0646\u0627\u0639\u064A\u0629." }, { name: "\u0627\u0644\u062E\u062F\u0645\u064A", detail: "\u062F\u0639\u0645 \u0625\u062F\u0627\u0631\u064A \u0648\u062A\u0633\u0648\u064A\u0642\u064A \u0644\u0644\u0645\u0646\u0634\u0622\u062A \u0627\u0644\u062E\u062F\u0645\u064A\u0629." }, { name: "\u0627\u0644\u0632\u0631\u0627\u0639\u064A", detail: "\u062A\u0648\u0631\u064A\u062F \u0648\u062E\u062F\u0645\u0627\u062A \u0645\u0633\u0627\u0646\u062F\u0629 \u0644\u0644\u0623\u0639\u0645\u0627\u0644 \u0627\u0644\u0632\u0631\u0627\u0639\u064A\u0629." }];
+  var steps = [{ name: "\u062A\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627", detail: "\u0627\u0630\u0643\u0631 \u0646\u0648\u0639 \u0627\u0644\u0639\u0645\u0644 \u0648\u0627\u0644\u0645\u062F\u064A\u0646\u0629." }, { name: "\u0627\u0644\u0645\u0639\u0627\u064A\u0646\u0629 \u0648\u0627\u0644\u062A\u0642\u064A\u064A\u0645", detail: "\u0646\u0631\u0627\u062C\u0639 \u0646\u0637\u0627\u0642 \u0627\u0644\u0639\u0645\u0644 \u0648\u0645\u062A\u0637\u0644\u0628\u0627\u062A\u0647." }, { name: "\u0639\u0631\u0636 \u0633\u0639\u0631", detail: "\u0646\u062D\u062F\u062F \u0627\u0644\u0628\u0646\u0648\u062F \u0648\u0627\u0644\u062A\u0643\u0644\u0641\u0629 \u0648\u0627\u0644\u0645\u062F\u0629." }, { name: "\u0627\u0644\u062A\u0646\u0641\u064A\u0630 \u0648\u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629", detail: "\u0646\u062A\u0627\u0628\u0639 \u0627\u0644\u0639\u0645\u0644 \u062D\u062A\u0649 \u0627\u0644\u062A\u0633\u0644\u064A\u0645." }];
+  var faq = [{ q: "\u0623\u064A\u0646 \u062A\u0642\u062F\u0645 \u0643\u064A\u0645\u064A\u0643\u0633 \u062E\u062F\u0645\u0627\u062A\u0647\u0627\u061F", a: "\u0646\u062E\u062F\u0645 \u062C\u0645\u064A\u0639 \u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0645\u0645\u0644\u0643\u0629\u060C \u0648\u0646\u0642\u062F\u0645 \u0627\u0644\u062E\u062F\u0645\u0629 \u062D\u0636\u0648\u0631\u064A\u0627\u064B \u0641\u064A \u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629 \u0648\u062C\u062F\u0629 \u0648\u0627\u0644\u0637\u0627\u0626\u0641 \u0648\u0627\u0644\u062C\u0645\u0648\u0645." }, { q: "\u0647\u0644 \u064A\u0644\u0632\u0645 \u0632\u064A\u0627\u0631\u0629 \u0627\u0644\u0645\u0643\u062A\u0628\u061F", a: "\u064A\u0645\u0643\u0646\u0643 \u0627\u0644\u062A\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627 \u062F\u0648\u0646 \u0632\u064A\u0627\u0631\u0629 \u0627\u0644\u0645\u0643\u062A\u0628. \u0627\u0644\u0632\u064A\u0627\u0631\u0629 \u0628\u0645\u0648\u0639\u062F \u0645\u0633\u0628\u0642." }, { q: "\u0645\u0627 \u0623\u0648\u0642\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u061F", a: "\u0645\u0646 \u0627\u0644\u0633\u0628\u062A \u0625\u0644\u0649 \u0627\u0644\u062E\u0645\u064A\u0633\u060C \u0645\u0646 \u0669 \u0635\u0628\u0627\u062D\u0627\u064B \u0625\u0644\u0649 \u0666 \u0645\u0633\u0627\u0621\u064B. \u0627\u0644\u062C\u0645\u0639\u0629 \u0645\u063A\u0644\u0642." }];
+  var whatsapp = "https://wa.me/966539797700";
+  var artwork = {
+    build: "M38 111V67l36-22v66m0-68 30-18 36 20v66m-36-86v86M38 67l35 20 67-42M74 87v24m-42 0h115M112 56l18 10m-18 4 18 10m-18 4 18 10",
+    supply: "M39 69l30-16 30 16-30 17z M39 69v27l30 18 30-18V69 M69 86v28 M91 53l26-14 26 14-26 16z M99 64v20l18 11 26-15V53 M117 69v26 M60 58l30 16 M109 43l25 15",
+    admin: "M52 41h67v77H52z M62 31h47v16H62z M65 64h7m7 0h25m-39 15h7m7 0h25m-39 15h7m7 0h25 M127 65h9v41h-9z M127 106l4.5 8 4.5-8",
+    marketing: "M42 108h104 M53 100V85h17v15m13 0V72h17v28m13 0V54h17v46 M52 67l31-16 14 3 32-21m-14 0h14v14"
+  };
+  function Art({ id: id2, num }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: `km-art km-art-${id2}`, "aria-hidden": "true", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { dir: "ltr", children: num }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", { viewBox: "0 0 180 132", fill: "none", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", { cx: "92", cy: "70", r: "54", opacity: ".28" }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", { cx: "92", cy: "70", r: "44", opacity: ".17" }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M16 70h148M92 12v108", opacity: ".21", strokeDasharray: "2 5" }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: artwork[id2], strokeWidth: "1.6", strokeLinejoin: "round", strokeLinecap: "round" })
+      ] })
+    ] });
+  }
+  var frameWidth = 360;
+  var frameHeight = 630;
+  var frameRate = 24;
+  var frameCount = 124;
+  function Crest() {
+    const canvas = (0, import_react.useRef)(null);
+    const frames = (0, import_react.useRef)(null);
+    const animation = (0, import_react.useRef)(0);
+    const run = (0, import_react.useRef)(0);
+    const pressed = (0, import_react.useRef)(false);
+    const [state, setState] = (0, import_react.useState)("idle");
+    function load() {
+      if (!frames.current) {
+        frames.current = Promise.all(motion_frames_default.map((src) => {
+          const image = new Image();
+          image.src = src;
+          return image.decode().then(() => image);
+        })).catch((error) => {
+          frames.current = null;
+          throw error;
+        });
+      }
+      return frames.current;
+    }
+    async function play(manual) {
+      if (manual) pressed.current = true;
+      const id2 = ++run.current;
+      cancelAnimationFrame(animation.current);
+      setState("loading");
+      try {
+        const sheets = await load();
+        if (id2 !== run.current) return;
+        if (!manual && (pressed.current || window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+          setState("idle");
+          return;
+        }
+        const surface = canvas.current;
+        const context = surface?.getContext("2d", { alpha: false });
+        if (!surface || !context) throw new Error("Canvas is unavailable");
+        let started = null;
+        let last = -1;
+        const tick = (now) => {
+          if (id2 !== run.current) return;
+          if (started === null) {
+            started = now;
+            setState("playing");
+          }
+          const elapsed = now - started;
+          const index = Math.min(frameCount - 1, Math.floor(elapsed * frameRate / 1e3));
+          if (index !== last) {
+            const inSheet = index % 36;
+            context.drawImage(
+              sheets[Math.floor(index / 36)],
+              inSheet % 6 * frameWidth,
+              Math.floor(inSheet / 6) * frameHeight,
+              frameWidth,
+              frameHeight,
+              0,
+              0,
+              frameWidth,
+              frameHeight
+            );
+            surface.dataset.frame = String(index);
+            last = index;
+          }
+          if (elapsed >= frameCount * 1e3 / frameRate) setState("ended");
+          else animation.current = requestAnimationFrame(tick);
+        };
+        animation.current = requestAnimationFrame(tick);
+      } catch {
+        if (id2 === run.current) setState("error");
+      }
+    }
+    (0, import_react.useEffect)(() => {
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) void play(false);
+      else void load().catch(() => {
+      });
+      return () => {
+        run.current++;
+        cancelAnimationFrame(animation.current);
+      };
+    }, []);
+    const visible = state === "playing" || state === "ended";
+    const label = state === "loading" ? "\u062C\u0627\u0631\u064D \u062A\u062D\u0645\u064A\u0644 \u0627\u0644\u0641\u064A\u062F\u064A\u0648" : visible ? "\u0625\u0639\u0627\u062F\u0629 \u062A\u0634\u063A\u064A\u0644 \u0627\u0644\u0641\u064A\u062F\u064A\u0648" : "\u062A\u0634\u063A\u064A\u0644 \u0627\u0644\u0641\u064A\u062F\u064A\u0648";
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-crest", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "km-orbit", "aria-hidden": "true" }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-motion", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: kemix_motion_poster_default, alt: "\u0634\u0639\u0627\u0631 \u0643\u064A\u0645\u064A\u0643\u0633", width: frameWidth, height: frameHeight }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("canvas", { ref: canvas, width: frameWidth, height: frameHeight, className: visible ? "km-playing" : "", "aria-hidden": "true" })
+      ] }),
+      !visible && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", { type: "button", className: "km-replay", onClick: () => void play(true), "aria-busy": state === "loading", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", { viewBox: "0 0 18 18", width: "14", height: "14", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M6 3.5 14 9l-8 5.5z", fill: "currentColor" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: label })
+      ] }),
+      state === "error" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("small", { className: "km-video-error", role: "status", children: "\u062A\u0639\u0630\u0651\u0631 \u062A\u062D\u0645\u064A\u0644 \u0627\u0644\u0641\u064A\u062F\u064A\u0648. \u0627\u0636\u063A\u0637 \u0644\u0644\u062A\u0634\u063A\u064A\u0644 \u0645\u0631\u0629 \u0623\u062E\u0631\u0649." })
+    ] });
+  }
+  function App() {
+    const [filter, setFilter] = (0, import_react.useState)("all");
+    const [active, setActive] = (0, import_react.useState)("km-home");
+    const shown = services.filter((s) => filter === "all" || s.group === filter);
+    function jump(e6, id2) {
+      e6.preventDefault();
+      const section = document.getElementById(id2);
+      if (section) {
+        setActive(id2);
+        section.focus({ preventScroll: true });
+        section.scrollIntoView({ block: "start" });
+      }
+    }
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FileCard, { lang: "ar", dir: "rtl", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-shell", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("aside", { className: "km-rail", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { className: "km-signature", href: "#km-home", onClick: (e6) => jump(e6, "km-home"), "aria-label": "\u0643\u064A\u0645\u064A\u0643\u0633\u060C \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: "km-sigil", src: kemix_logo_default, width: "25", height: "34", alt: "" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("bdi", { children: "KEMIX" }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("small", { children: "\u0643\u064A\u0645\u064A\u0643\u0633" })
+          ] })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "km-nav", "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u0635\u0641\u062D\u0629", children: sections.map((n) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { href: `#${n.id}`, onClick: (e6) => jump(e6, n.id), "aria-current": active === n.id ? "location" : void 0, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { kind: n.icon }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: n.label })
+        ] }, n.id)) }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-place", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { kind: "pin" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+            "\u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629",
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("small", { children: "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0627\u0644\u0633\u0639\u0648\u062F\u064A\u0629" })
+          ] })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { className: "km-english", href: "https://kemixgroup.com/en/", target: "_blank", rel: "noopener noreferrer", "aria-label": "English, current website", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("bdi", { children: "English" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { kind: "external" })
+        ] })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", { className: "km-main", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("header", { id: "km-home", className: "km-top", tabIndex: -1 }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "km-hero", "aria-labelledby": "km-title", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-intro", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { className: "km-kicker", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {}),
+              " \u0634\u0631\u0643\u0629 \u0633\u0639\u0648\u062F\u064A\u0629 \xB7 \u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629"
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { id: "km-title", children: "\u0643\u064A\u0645\u064A\u0643\u0633" }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "km-tagline", children: "\u0625\u0631\u062B \xB7 \u0627\u0628\u062A\u0643\u0627\u0631 \xB7 \u0623\u062B\u0631" }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "km-tag-en", dir: "ltr", children: "Legacy \xB7 Innovation \xB7 Impact" }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "km-desc", children: "\u0645\u0642\u0627\u0648\u0644\u0627\u062A \u0648\u062A\u0648\u0631\u064A\u062F\u0627\u062A \u0648\u062E\u062F\u0645\u0627\u062A \u0623\u0639\u0645\u0627\u0644 \u0644\u0644\u0634\u0631\u0643\u0627\u062A \u0648\u0627\u0644\u0645\u0624\u0633\u0633\u0627\u062A \u0641\u064A \u062C\u0645\u064A\u0639 \u0623\u0646\u062D\u0627\u0621 \u0627\u0644\u0645\u0645\u0644\u0643\u0629." }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { className: "km-cta", href: "#km-services", onClick: (e6) => jump(e6, "km-services"), children: [
+              "\u0627\u0633\u062A\u0643\u0634\u0641 \u0627\u0644\u062E\u062F\u0645\u0627\u062A ",
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { kind: "arrow" })
+            ] })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Crest, {})
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { id: "km-services", className: "km-section", tabIndex: -1, "aria-labelledby": "km-services-title", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-section-head", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "km-overline", children: "\u062A\u0635\u0641\u0651\u062D \u062D\u0633\u0628 \u0627\u062D\u062A\u064A\u0627\u062C\u0643" }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "km-services-title", children: "\u0627\u0633\u062A\u0643\u0634\u0641 \u062E\u062F\u0645\u0627\u062A\u0646\u0627" })
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "km-count", "aria-live": "polite", children: ["\u0644\u0627 \u062A\u0648\u062C\u062F \u062E\u062F\u0645\u0627\u062A", "\u062E\u062F\u0645\u0629 \u0648\u0627\u062D\u062F\u0629", "\u062E\u062F\u0645\u062A\u0627\u0646", "\u0663 \u062E\u062F\u0645\u0627\u062A", "\u0664 \u062E\u062F\u0645\u0627\u062A"][shown.length] })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "km-filters", role: "group", "aria-label": "\u0641\u0644\u062A\u0631\u0629 \u0627\u0644\u062E\u062F\u0645\u0627\u062A", children: filters.map((f) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FileButton, { pill: true, compact: true, variant: "secondary", selected: filter === f.id, "aria-pressed": filter === f.id, onClick: () => setFilter(f.id), children: f.label }, f.id)) }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "km-grid", children: shown.map((s) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", { className: "km-tile", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Art, { id: s.id, num: s.num }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-tile-body", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: s.title }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: s.desc }),
+              s.path && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { className: "km-textlink", href: s.path, target: "_blank", rel: "noopener noreferrer", "aria-label": `\u062A\u0641\u0627\u0635\u064A\u0644 ${s.title} \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0644\u062D\u0627\u0644\u064A`, children: [
+                "\u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u062E\u062F\u0645\u0629 ",
+                /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { kind: "external" })
+              ] })
+            ] })
+          ] }, s.id)) })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-lower", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { id: "km-coverage", className: "km-section", tabIndex: -1, "aria-labelledby": "km-coverage-title", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "km-section-head", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "km-overline", children: "\u0644\u0645\u0646 \u0646\u0639\u0645\u0644" }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "km-coverage-title", children: "\u0627\u0644\u0642\u0637\u0627\u0639\u0627\u062A \u0627\u0644\u062A\u064A \u0646\u062E\u062F\u0645\u0647\u0627" })
+            ] }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "km-sector-grid", children: sectors.map((s) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", { className: "km-sector", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: s.name }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: s.detail })
+            ] }, s.name)) }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-coverage", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { kind: "pin" }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: "\u062A\u063A\u0637\u064A\u0629 \u0639\u0644\u0649 \u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u0645\u0645\u0644\u0643\u0629" }),
+                /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "\u062E\u062F\u0645\u0629 \u062D\u0636\u0648\u0631\u064A\u0629 \u0641\u064A \u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629 \u0648\u062C\u062F\u0629 \u0648\u0627\u0644\u0637\u0627\u0626\u0641 \u0648\u0627\u0644\u062C\u0645\u0648\u0645." })
+              ] })
+            ] })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "km-section", "aria-labelledby": "km-process-title", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "km-section-head", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "km-overline", children: "\u0645\u0646 \u0627\u0644\u0637\u0644\u0628 \u0625\u0644\u0649 \u0627\u0644\u062A\u0633\u0644\u064A\u0645" }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "km-process-title", children: "\u0643\u064A\u0641 \u0646\u0639\u0645\u0644 \u0645\u0639\u0643" })
+            ] }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ol", { className: "km-steps", children: steps.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { dir: "ltr", children: [
+                "0",
+                i + 1
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: s.name }),
+                /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: s.detail })
+              ] })
+            ] }, s.name)) })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "km-section", "aria-labelledby": "km-faq-title", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "km-section-head", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "km-faq-title", children: "\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0634\u0627\u0626\u0639\u0629" }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "km-faq", children: faq.map((s) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("details", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("summary", { children: s.q }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: s.a })
+            ] }, s.q)) })
+          ] })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { id: "km-contact", className: "km-contact", tabIndex: -1, "aria-labelledby": "km-contact-title", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "km-overline", children: "\u062A\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627" }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "km-contact-title", children: "\u062A\u062D\u062A\u0627\u062C \u0639\u0631\u0636 \u0633\u0639\u0631\u061F" }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "\u0623\u0631\u0633\u0644 \u0644\u0646\u0627 \u0646\u0648\u0639 \u0627\u0644\u062E\u062F\u0645\u0629 \u0648\u0627\u0644\u0645\u062F\u064A\u0646\u0629 \u0644\u0646\u0631\u0627\u062C\u0639 \u0637\u0644\u0628\u0643." })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "km-contact-links", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { className: "km-cta", href: whatsapp, target: "_blank", rel: "noopener noreferrer", children: [
+              "\u062A\u0648\u0627\u0635\u0644 \u0639\u0628\u0631 \u0648\u0627\u062A\u0633\u0627\u0628 ",
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { kind: "external" })
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { className: "km-textlink", href: "mailto:info@kemixgroup.com", target: "_blank", rel: "noopener noreferrer", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("bdi", { children: "info@kemixgroup.com" }) })
+          ] })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("footer", { className: "km-footer", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "\u0643\u064A\u0645\u064A\u0643\u0633 \xB7 \u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "\u0625\u0631\u062B \xB7 \u0627\u0628\u062A\u0643\u0627\u0631 \xB7 \u0623\u062B\u0631" })
+        ] })
+      ] })
+    ] }) });
+  }
+
+  // src/main.tsx
+  var import_jsx_runtime2 = __toESM(require_jsx_runtime());
+  (0, import_client.createRoot)(document.getElementById("root")).render(/* @__PURE__ */ (0, import_jsx_runtime2.jsx)(FileRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(App, {}) }));
+})();
+/*! Bundled license information:
+
+classnames/index.js:
+  (*!
+  	Copyright (c) 2018 Jed Watson.
+  	Licensed under the MIT License (MIT), see
+  	http://jedwatson.github.io/classnames
+  *)
+*/
+/*! Bundled license information:
+
+react/cjs/react.production.min.js:
+  (**
+   * @license React
+   * react.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react/cjs/react-jsx-runtime.production.min.js:
+  (**
+   * @license React
+   * react-jsx-runtime.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+scheduler/cjs/scheduler.production.min.js:
+  (**
+   * @license React
+   * scheduler.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react-dom/cjs/react-dom.production.min.js:
+  (**
+   * @license React
+   * react-dom.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react-router/dist/development/chunk-BV7QT456.mjs:
+react-router/dist/development/chunk-HT4INDD5.mjs:
+react-router/dist/development/dom-export.mjs:
+react-router/dist/development/index.mjs:
+  (**
+   * react-router v7.18.3
+   *
+   * Copyright (c) Remix Software Inc.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE.md file in the root directory of this source tree.
+   *
+   * @license MIT
+   *)
+
+react-router-dom/dist/index.mjs:
+  (**
+   * react-router-dom v7.18.3
+   *
+   * Copyright (c) Remix Software Inc.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE.md file in the root directory of this source tree.
+   *
+   * @license MIT
+   *)
+*/
